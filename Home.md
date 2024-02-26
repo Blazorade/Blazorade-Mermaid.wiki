@@ -13,4 +13,4 @@ Blazorade Mermaid is very simple to use in your application. Simply follow the s
     - `@using Blazorade.Mermaid.Components`
 3. Add the `<MermaidDiagram>` component to the page you want to show a diagram on, and set the `Definition` parameter to the definition for the diagram you want to show.
 
-See the Samples section for more detailed information on how to use Blazorade Mermaid.
+See the [Samples section](./Samples) for more detailed information on how to use Blazorade Mermaid.
