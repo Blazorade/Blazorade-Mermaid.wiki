@@ -15,6 +15,5 @@ Blazorade Mermaid is very simple to use in your application. Simply follow the s
 
 ## Further Reading
 
-See the [Samples section](./Samples) for more detailed information on how to use Blazorade Mermaid.
-
-Be sure to also check out [this article about Blazorade Mermaid](https://mikaberglund.com/blazor-apps-with-mermaid-diagrams-using-blazorade-mermaid/) on my blog.
+- [Samples section](./Samples) - Contains sample code on how to use Blazorade Mermaid in your application
+- [Blog article](https://mikaberglund.com/blazor-apps-with-mermaid-diagrams-using-blazorade-mermaid/) - An article on by blog about Blazorade Mermaid.
