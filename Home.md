@@ -5,7 +5,7 @@ The Blazorade Mermaid library allows you to easily add [Mermaid diagrams](https:
 Blazorade Mermaid currently supports Mermaid v10, by importing this [Mermaid script](https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs).
 
 Hope you find this wiki helpful when adding Blazorade Mermaid to your application. Remember also to read this article on my blog for more information about this library.
-https://mikaberglund.com/blazor-apps-with-mermaid-diagrams-using-blazorade-mermaid/
+- https://mikaberglund.com/blazor-apps-with-mermaid-diagrams-using-blazorade-mermaid/
 
 ## Getting Started
 
