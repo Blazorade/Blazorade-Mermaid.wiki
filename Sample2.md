@@ -7,13 +7,21 @@ Assume that you have a Blazor page that renders HTML content from a database. Fo
 ```HTML
 @this.HtmlContent
 
-<MermaidRender />
+<MermaidRender Selector="pre.mermaid" />
 
 @code {
 
 private string Markup = @"
 <h1>A Mermaid Diagram</h1>
 <p>Below is a Mermaid diagram rendered by the <code>MermaidRender</code> component.</p>
+
+<pre class="mermaid">
+pie title Petz adopted by volunteers
+""Dogs"": 386
+""Cats"": 85
+""Rats"": 15
+
+</pre>
 ";
 
 private MarkupString? HtmlContent { get; set; }
