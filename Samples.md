@@ -3,3 +3,4 @@
 Here are a few samples that show you how easy it is to use Blazorade Mermaid.
 
 - [Update Diagram](./Sample1)
+- [Use the `MermaidRender` Component](./Sample2)
