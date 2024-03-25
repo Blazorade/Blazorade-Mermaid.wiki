@@ -11,13 +11,16 @@ Assume that you have a Blazor page that renders HTML content from a database. Fo
 
 @code {
 
-private string htmlMarkup = @"
+private string Markup = @"
 <h1>A Mermaid Diagram</h1>
 <p>Below is a Mermaid diagram rendered by the <code>MermaidRender</code> component.</p>
 ";
 
-private MarkupString HtmlContent { get; set; }
+private MarkupString? HtmlContent { get; set; }
 
-
+protected override void OnParametersSet()
+{
+    this.HtmlContent = new MarkupString(this.Markup)
+}
 }
 ```
