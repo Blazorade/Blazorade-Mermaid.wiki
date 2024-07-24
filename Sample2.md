@@ -22,4 +22,4 @@ pie title Petz adopted by volunteers
 
 ## Dynamically Changing Content
 
-If your application dynamically generates the content it displays, or if that content dynamically changes, then you might want to have a look at the [`HtmlRender`](./Sample3.md) component as well.
+If your application dynamically generates the content it displays, or if that content dynamically changes, then you might want to have a look at the [`HtmlRender`](./Sample3) component as well.
